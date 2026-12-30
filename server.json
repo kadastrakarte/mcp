@@ -3,7 +3,7 @@
   "name": "lv.kadastrakarte/ipasumi",
   "title": "Kadastra Karte – Latvian real estate",
   "description": "Latvian property data: cadastre, registered sales, listings, rents, price estimates, risks.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://kadastrakarte.lv/mcp",
   "icons": [
     {
