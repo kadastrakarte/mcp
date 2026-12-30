@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "lv.kadastrakarte/ipasumi",
+  "title": "Kadastra Karte – Latvian real estate",
+  "description": "Latvian property data: cadastre, registered sales, listings, rents, price estimates, risks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kadastrakarte.lv/mcp",
+  "icons": [
+    {
+      "src": "https://kadastrakarte.lv/brand/kadastra-karte-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kadastrakarte.lv/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/kadastrakarte/mcp",
+    "source": "github"
+  }
+}
